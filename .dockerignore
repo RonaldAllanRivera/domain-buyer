@@ -1,0 +1,12 @@
+.git
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+.venv
+backend/.venv
+.env
+.env.*
+node_modules
+frontend/node_modules

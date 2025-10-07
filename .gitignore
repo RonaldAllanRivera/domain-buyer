@@ -1,0 +1,66 @@
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Python / Flask
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+instance/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node / Vue.js
+node_modules/
+frontend/node_modules/
+pnpm-lock.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+
+# Build outputs
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+coverage/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# Misc
+.pytest_cache/
+.sass-cache/
+.cache-loader/
