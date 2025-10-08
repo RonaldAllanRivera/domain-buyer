@@ -111,7 +111,22 @@ Containers mount the local source directories for hot reload.
 1. Add `127.0.0.1 domain-buyer.test` to your `/etc/hosts` (or Windows hosts file).
 2. The Nginx proxy (`nginx/default.conf`) serves the Vue app at `/` and proxies `/api/*` to Flask.
 3. Update `VITE_API_BASE_URL` in `.env` to `http://domain-buyer.test/api` for consistent API calls.
-4. Ensure a PostgreSQL instance is running locally (e.g., via DBeaver); the backend connects using the credentials above.
+4. Ensure a PostgreSQL instance is running locally (see below); the backend connects using the credentials above.
+
+##### Quick Postgres start (Docker)
+
+If you do not already have Postgres installed, start a standalone container that matches the `.env` defaults:
+
+```bash
+docker run --name domain-buyer-postgres \
+  -p 5434:5432 \
+  -e POSTGRES_DB=domain_buyer_db \
+  -e POSTGRES_USER=domain_buyer_db \
+  -e POSTGRES_PASSWORD=91903 \
+  -d postgres:16
+```
+
+The backend automatically builds its `SQLALCHEMY_DATABASE_URI` from these variables, so no manual `DATABASE_URL` export is required.
 
 ### Backend (Manual)
 

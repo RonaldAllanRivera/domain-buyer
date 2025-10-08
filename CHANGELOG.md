@@ -17,6 +17,11 @@ All notable changes to this project will be documented in this file.
 - Created `PLAN.md` outlining architecture and roadmap.
 - Added `README.md` with setup instructions and project overview.
 
+### Fixed
+
+- Restored Flask configuration helper so `SQLALCHEMY_DATABASE_URI` is derived from `.env` when `DATABASE_URL` is absent, preventing backend crashes and downstream 502 responses.
+- Expanded README with quick-start Postgres container instructions to align with the new connection flow.
+
 ---
 
 Changelog format inspired by [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).

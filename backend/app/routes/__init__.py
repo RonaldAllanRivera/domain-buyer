@@ -4,6 +4,7 @@ from __future__ import annotations
 from flask import Blueprint, Flask
 
 from .auth import auth_bp
+from .internetbs import internetbs_bp
 from .health import health_bp
 
 
@@ -13,5 +14,6 @@ def register_blueprints(app: Flask) -> None:
 
     api_v1.register_blueprint(health_bp)
     api_v1.register_blueprint(auth_bp)
+    api_v1.register_blueprint(internetbs_bp)
 
     app.register_blueprint(api_v1)
